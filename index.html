@@ -17,7 +17,7 @@
         <img src="images/figma/portrait.png" width="64" height="64" alt="Портрет Виктории Напрюшкиной" />
         <span>Напрюшкина Виктория</span>
       </a>
-      <nav class="site-nav" aria-label="Контакты">
+      <nav class="site-nav" aria-label="Основная навигация">
         <a href="https://drive.google.com/file/d/1MLDWBVBqCz2SjESxH9-on2-kVFLBnGsP/view?usp=sharing" target="_blank" rel="noreferrer">CV</a>
         <a href="https://t.me/torinap" target="_blank" rel="noreferrer">TG</a>
         <button class="email-copy" type="button" data-copy-email="viknap2006@yandex.ru" aria-label="E-mail — скопировать адрес">E-mail</button>
@@ -44,48 +44,68 @@
           </div>
         </article>
 
-        <article class="case" id="radiohead" aria-labelledby="radiohead-title" tabindex="-1">
+        <article class="case" id="alter-band" aria-labelledby="alter-band-title">
           <figure class="project">
-            <img src="images/04.jpg" width="2636" height="1483" alt="Красно-белая обложка лонгрида «Феномен сплочённости» о Radiohead" loading="lazy" decoding="async" />
+            <a class="case__cover-link" href="alter-band.html" aria-label="Открыть кейс Alter Band">
+              <img src="images/ALTER.png" width="1727" height="946" alt="Alter Band — сервис для поиска сессионных рок-музыкантов" loading="lazy" decoding="async" />
+            </a>
           </figure>
+          <div class="case__caption">
+            <h2 id="alter-band-title"><a class="case__title-link" href="alter-band.html">Alter Band</a></h2>
+            <span class="case__tag">Продуктовый дизайн</span>
+          </div>
+        </article>
+
+        <article class="case" id="radiohead" aria-labelledby="radiohead-title" tabindex="-1">
+          <a class="case__cover-link" href="radiohead.html" aria-label="Открыть кейс «Radiohead: лонгрид»">
+            <figure class="project">
+              <img src="images/04.jpg" width="2636" height="1483" alt="Красно-белая обложка лонгрида «Феномен сплочённости» о Radiohead" loading="lazy" decoding="async" />
+            </figure>
+          </a>
 
           <div class="case__caption">
-            <h2 id="radiohead-title">Radiohead — «Феномен сплочённости»</h2>
+            <h2 id="radiohead-title"><a class="case__title-link" href="radiohead.html">Radiohead — «Феномен сплочённости»</a></h2>
             <span class="case__tag">Лонгрид</span>
           </div>
         </article>
 
-        <div class="project-row project-row--paired-cases">
+        <div class="project-row project-row--paired-cases" hidden>
           <article class="case" id="tolko-etiketka" aria-labelledby="tolko-etiketka-title" tabindex="-1">
-            <figure class="project">
-              <img src="images/05.jpg" width="1229" height="1114" alt="Чёрный пиксельный знак на жёлтом круге" loading="lazy" decoding="async" />
-            </figure>
+            <a class="case__cover-link" href="tolko-etiketka.html" aria-label="Открыть кейс «Только этикетка»">
+              <figure class="project">
+                <img src="images/05.jpg" width="1229" height="1114" alt="Чёрный пиксельный знак на жёлтом круге" loading="lazy" decoding="async" />
+              </figure>
+            </a>
 
             <div class="case__caption">
-              <h2 id="tolko-etiketka-title">Только этикетка</h2>
+              <h2 id="tolko-etiketka-title"><a class="case__title-link" href="tolko-etiketka.html">Только этикетка</a></h2>
               <span class="case__tag">Многостраничный веб-сайт</span>
             </div>
           </article>
 
           <article class="case" id="futsu-futsu" aria-labelledby="futsu-futsu-title" tabindex="-1">
-            <figure class="project">
-              <img src="images/06.jpg" width="1376" height="1115" alt="Иллюстрация рамена на оранжевом фоне" loading="lazy" decoding="async" />
-            </figure>
+            <a class="case__cover-link" href="futsu-futsu.html" aria-label="Открыть кейс «Futsu-futsu»">
+              <figure class="project">
+                <img src="images/06.jpg" width="1376" height="1115" alt="Иллюстрация рамена на оранжевом фоне" loading="lazy" decoding="async" />
+              </figure>
+            </a>
 
             <div class="case__caption">
-              <h2 id="futsu-futsu-title">Раменная Futsu-futsu</h2>
+              <h2 id="futsu-futsu-title"><a class="case__title-link" href="futsu-futsu.html">Раменная Futsu-futsu</a></h2>
               <span class="case__tag">Приложение и айдентика</span>
             </div>
           </article>
         </div>
 
         <article class="case" id="tails" aria-labelledby="tails-title" tabindex="-1" hidden>
-          <figure class="project">
-            <img src="images/07.jpg" width="2627" height="1500" alt="«С хвостиком» — приложение с маршрутами для путешествий с питомцем" loading="lazy" decoding="async" />
-          </figure>
+          <a class="case__cover-link" href="with-tail.html" aria-label="Открыть кейс «С хвостиком»">
+            <figure class="project">
+              <img src="images/07.jpg" width="2627" height="1500" alt="«С хвостиком» — приложение с маршрутами для путешествий с питомцем" loading="lazy" decoding="async" />
+            </figure>
+          </a>
 
           <div class="case__caption">
-            <h2 id="tails-title">«С хвостиком» — маршруты для поездок с питомцем</h2>
+            <h2 id="tails-title"><a class="case__title-link" href="with-tail.html">«С хвостиком» — маршруты для поездок с питомцем</a></h2>
             <span class="case__tag">UX/UI</span>
           </div>
         </article>
@@ -101,56 +121,64 @@
           </div>
         </article>
 
-        <article class="case" id="bookmarks" aria-labelledby="bookmarks-title" tabindex="-1">
-          <figure class="project">
-            <img src="images/09.jpg" width="2636" height="1700" alt="Книжная закладка между страницами раскрытой книги" loading="lazy" decoding="async" />
-          </figure>
+        <article class="case" id="bookmarks" aria-labelledby="bookmarks-title" tabindex="-1" hidden>
+          <a class="case__cover-link" href="travelog.html" aria-label="Открыть кейс «Травелог»">
+            <figure class="project">
+              <img src="images/09.jpg" width="2636" height="1700" alt="Книжная закладка между страницами раскрытой книги" loading="lazy" decoding="async" />
+            </figure>
+          </a>
 
           <div class="case__caption">
-            <h2 id="bookmarks-title">Серия книжных закладок</h2>
-            <span class="case__tag">Полиграфия</span>
+            <h2 id="bookmarks-title"><a class="case__title-link" href="travelog.html">Травелог</a></h2>
+            <span class="case__tag">Брендинг и UX/UI</span>
           </div>
         </article>
 
         <article class="case" id="donor-app" aria-labelledby="donor-app-title" tabindex="-1">
-          <div class="project-row project-row--icons">
-            <figure class="project">
-              <img src="images/10.jpg" width="1295" height="1333" alt="Оранжевая иконка приложения на голубом фоне" loading="lazy" decoding="async" />
-            </figure>
-            <figure class="project">
-              <img src="images/11.jpg" width="1326" height="1326" alt="Объёмное сердце в голубых и оранжевых тонах" loading="lazy" decoding="async" />
-            </figure>
-          </div>
+          <a class="case__cover-link" href="from-heart.html" aria-label="Открыть кейс «От сердца»">
+            <div class="project-row project-row--icons">
+              <figure class="project">
+                <img src="images/10.jpg" width="1295" height="1333" alt="Оранжевая иконка приложения на голубом фоне" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="project">
+                <img src="images/11.jpg" width="1326" height="1326" alt="Объёмное сердце в голубых и оранжевых тонах" loading="lazy" decoding="async" />
+              </figure>
+            </div>
+          </a>
 
           <div class="case__caption">
-            <h2 id="donor-app-title">Приложение для доноров</h2>
+            <h2 id="donor-app-title"><a class="case__title-link" href="from-heart.html">«От сердца» — приложение для доноров</a></h2>
             <span class="case__tag">UX/UI</span>
           </div>
         </article>
 
         <article class="case" id="micropark-identity" aria-labelledby="micropark-identity-title" tabindex="-1">
-          <div class="project-row project-row--micropark">
-            <figure class="project">
-              <img src="images/02.jpg" width="1261" height="1169" alt="Фирменный бейдж сотрудника «Микропарка»" loading="lazy" decoding="async" />
-            </figure>
-            <figure class="project">
-              <img src="images/03.jpg" width="1334" height="1168" alt="Логотип «Микропарка» на зелёном фоне" loading="lazy" decoding="async" />
-            </figure>
-          </div>
+          <a class="case__cover-link" href="micropark-identity.html" aria-label="Открыть кейс «Микропарк: айдентика»">
+            <div class="project-row project-row--micropark">
+              <figure class="project">
+                <img src="images/02.jpg" width="1261" height="1169" alt="Фирменный бейдж сотрудника «Микропарка»" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="project">
+                <img src="images/03.jpg" width="1334" height="1168" alt="Логотип «Микропарка» на зелёном фоне" loading="lazy" decoding="async" />
+              </figure>
+            </div>
+          </a>
 
           <div class="case__caption">
-            <h2 id="micropark-identity-title">«Микропарк» — айдентика</h2>
+            <h2 id="micropark-identity-title"><a class="case__title-link" href="micropark-identity.html">«Микропарк» — айдентика</a></h2>
             <span class="case__tag">Брендинг</span>
           </div>
         </article>
 
         <article class="case" id="micropark-3d" aria-labelledby="micropark-3d-title" tabindex="-1">
-          <figure class="project">
-            <img src="images/12.jpg" width="2636" height="1500" alt="3D-визуализация «Микропарка» с посетительницей у указателя" loading="lazy" decoding="async" />
-          </figure>
+          <a class="case__cover-link" href="micropark-3d.html" aria-label="Открыть кейс «Микропарк: 3D-пространство»">
+            <figure class="project">
+              <img src="images/12.jpg" width="2636" height="1500" alt="3D-визуализация «Микропарка» с посетительницей у указателя" loading="lazy" decoding="async" />
+            </figure>
+          </a>
 
           <div class="case__caption">
-            <h2 id="micropark-3d-title">«Микропарк» — навигация в парке</h2>
+            <h2 id="micropark-3d-title"><a class="case__title-link" href="micropark-3d.html">«Микропарк» — навигация в парке</a></h2>
             <span class="case__tag">3D-пространство</span>
           </div>
         </article>

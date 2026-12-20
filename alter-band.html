@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Сервис для артистов и сессионных музыкантов. Лендинг объясняет, как найти замену на концерт, кому подходит сервис и как к нему присоединиться." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Alter Band — Виктория Напрюшкина</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#case-title">Перейти к кейсу</a>
+
+    <header class="site-header shell" aria-label="Шапка сайта">
+      <a class="identity" href="index.html" aria-label="На главную">
+        <img src="images/figma/portrait.png" width="64" height="64" alt="Портрет Виктории Напрюшкиной" />
+        <span>Напрюшкина Виктория</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="https://drive.google.com/file/d/1MLDWBVBqCz2SjESxH9-on2-kVFLBnGsP/view?usp=sharing" target="_blank" rel="noreferrer">CV</a>
+        <a href="https://t.me/torinap" target="_blank" rel="noreferrer">TG</a>
+        <button class="email-copy" type="button" data-copy-email="viknap2006@yandex.ru" aria-label="E-mail — скопировать адрес">E-mail</button>
+      </nav>
+    </header>
+
+    <main>
+      <header class="case-page__intro shell">
+        <h1 id="case-title">Alter Band</h1>
+        <p class="case-page__description">Сервис поиска сессионных рок-музыкантов. Артисты могут искать замену или участника на отдельное выступление, а музыканты — находить проекты по инструменту, городу и дате.</p>
+        <dl class="case-page__meta">
+          <dt>Категория</dt>
+          <dd>Брендинг, продуктовый дизайн, лендинг, веб-разработка</dd>
+          <dt>Год</dt>
+          <dd>2026</dd>
+          <dt>Статус</dt>
+          <dd>MVP в разработке</dd>
+        </dl>
+        <p class="product-case__landing"><a class="case__title-link" href="https://alterband.ru/" target="_blank" rel="noopener noreferrer">Открыть лендинг alterband.ru</a></p>
+      </header>
+
+      <figure class="product-case__cover shell-wide">
+        <img src="images/ALTER.png" width="1727" height="946" alt="Alter Band — сервис для поиска сессионных рок-музыкантов" fetchpriority="high" />
+      </figure>
+
+      <section class="product-case shell-wide" aria-label="Продуктовый кейс и план продвижения">
+        <section class="product-case__section" aria-labelledby="alter-goal">
+          <h2 id="alter-goal">Цель продукта</h2>
+          <p>Сократить путь от запроса «нужен музыкант на конкретную дату» до подтверждённой договорённости. На этапе запуска задача лендинга — объяснить этот сценарий и собрать заявки от артистов и музыкантов для первого пилота.</p>
+        </section>
+        <section class="product-case__section" aria-labelledby="alter-tasks">
+          <h2 id="alter-tasks">Задачи</h2>
+          <ul>
+            <li>Описать два сценария: артисту нужно найти музыканта, а музыканту — подходящее выступление.</li>
+            <li>Определить данные для подбора: город, дата, инструмент, жанр и формат выступления.</li>
+            <li>Подготовить лендинг и форму заявки. Собрать обратную связь, чтобы выбрать функции для первой версии.</li>
+          </ul>
+        </section>
+        <section class="product-case__section" aria-labelledby="alter-promotion">
+          <h2 id="alter-promotion">План продвижения</h2>
+          <ol>
+            <li><strong>Начать с пилота в одном городе.</strong> Привлекать артистов и музыкантов параллельно, чтобы на первые заявки было кому откликнуться.</li>
+            <li><strong>Проверить каналы.</strong> Публикации в музыкальных Telegram- и VK-сообществах, партнёрства с репетиционными базами и студиями, поисковые материалы про замену музыканта на концерт. Для каждого канала — отдельная ссылка с UTM-меткой.</li>
+            <li><strong>Проверить подбор вручную.</strong> Провести первые заявки по цепочке «лендинг → заявка → подходящий отклик → договорённость» и выявить, на каком шаге люди останавливаются.</li>
+          </ol>
+        </section>
+        <section class="product-case__section" aria-labelledby="alter-metrics">
+          <h2 id="alter-metrics">Как оценивать пилот</h2>
+          <p>Сравнивать по каналам конверсию из визита в заявку и долю заявок, которые подходят для пилота. Для подбора отслеживать время до первого подходящего отклика и долю запросов, завершившихся подтверждённой договорённостью. Эти показатели запланированы к сбору после запуска пилота.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer shell project-footer">
+      <p>2026 Напрюшкина Виктория</p>
+      <div class="footer__links">
+        <button class="email-copy" type="button" data-copy-email="viknap2006@yandex.ru" aria-label="Скопировать адрес viknap2006@yandex.ru">viknap2006@yandex.ru</button>
+        <a href="https://t.me/torinap" target="_blank" rel="noreferrer"><span>tg:</span> @torinap</a>
+      </div>
+    </footer>
+    <p class="copy-status" role="status"></p>
+  </body>
+</html>
