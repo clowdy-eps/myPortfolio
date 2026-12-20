@@ -4,6 +4,12 @@
   --paper: #fff;
   --orange: #f9651b;
   --page-pad: clamp(20px, 4.17vw, 80px);
+  --text-nav: clamp(16px, 1.04vw, 20px);
+  --text-body: clamp(17px, 1.04vw, 20px);
+  --text-caption: clamp(16px, 1.25vw, 24px);
+  --text-hero: clamp(46px, 4.1vw, 78px);
+  --text-project-title: clamp(36px, 3.35vw, 64px);
+  --text-project-body: clamp(14px, 0.94vw, 18px);
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color: var(--ink);
   background: var(--paper);
@@ -42,7 +48,7 @@ img { display: block; max-width: 100%; }
   display: inline-flex;
   align-items: center;
   gap: 24px;
-  font-size: clamp(16px, 1.04vw, 20px);
+  font-size: var(--text-nav);
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.01em;
@@ -58,7 +64,7 @@ img { display: block; max-width: 100%; }
   display: flex;
   align-items: center;
   gap: clamp(28px, 3.65vw, 70px);
-  font-size: clamp(16px, 1.04vw, 20px);
+  font-size: var(--text-nav);
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.01em;
@@ -102,11 +108,6 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   max-width: calc(100% - 32px);
   width: max-content;
   margin: 0;
-  padding: 10px 16px;
-  border: 1px solid #dedede;
-  border-radius: 999px;
-  background: var(--paper);
-  box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
   font-size: clamp(14px, 1vw, 16px);
   line-height: 1.3;
   overflow-wrap: anywhere;
@@ -139,7 +140,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
 .intro h1 {
   max-width: 1120px;
   margin: 0;
-  font-size: clamp(46px, 4.1vw, 78px);
+  font-size: var(--text-hero);
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.045em;
@@ -147,7 +148,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
 .intro p {
   max-width: 472px;
   margin: 0;
-  font-size: clamp(17px, 1.04vw, 20px);
+  font-size: var(--text-body);
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: -0.01em;
@@ -164,6 +165,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   gap: clamp(12px, 1.15vw, 22px);
   scroll-margin-top: 24px;
 }
+.case[hidden] { display: none; }
 .case__caption {
   display: flex;
   flex-wrap: wrap;
@@ -171,7 +173,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   gap: 4px clamp(10px, 0.75vw, 14px);
   padding-bottom: clamp(12px, 1vw, 20px);
   border-bottom: 1px solid #dedede;
-  font-size: clamp(16px, 1.25vw, 24px);
+  font-size: var(--text-caption);
   line-height: 1.3;
 }
 .case__caption h2 {
@@ -231,44 +233,23 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   --column-gap: clamp(5px, 0.42vw, 8px);
 }
 
-.case-page {
-  --page-pad: clamp(20px, 4.73vw, 91px);
-}
-.case-page .identity,
-.case-page .site-nav {
-  font-size: clamp(16px, 1.46vw, 28px);
-  font-weight: 400;
-  letter-spacing: -0.03em;
-}
-.case-page .site-nav {
-  flex-wrap: wrap;
-  column-gap: clamp(16px, 2.08vw, 40px);
-  row-gap: 12px;
-}
-.case-page .identity img {
-  width: clamp(60px, 4.73vw, 91px);
-  height: auto;
-  flex-basis: auto;
-}
 .case-page__intro {
   padding-block: clamp(52px, 5.9vw, 113px) clamp(36px, 3.3vw, 63px);
 }
 .case-page__intro h1 {
   margin: 0 0 clamp(32px, 3.65vw, 70px);
-  color: #000;
-  font-size: clamp(48px, 5vw, 96px);
+  font-size: var(--text-project-title);
   font-weight: 500;
   line-height: 1;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.045em;
 }
 .case-page__meta {
   display: grid;
   grid-template-columns: minmax(max-content, clamp(100px, 8.8vw, 169px)) minmax(0, 1fr);
   row-gap: clamp(16px, 1.77vw, 34px);
   margin: 0;
-  color: #000;
-  font-size: clamp(16px, 1.25vw, 24px);
-  line-height: 1.2;
+  font-size: var(--text-project-body);
+  line-height: 1.3;
   letter-spacing: -0.01em;
 }
 .case-page__meta dd { margin: 0; }
@@ -385,20 +366,19 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
 }
 
 @media (max-width: 640px) {
-  :root { --page-pad: 16px; }
+  :root {
+    --page-pad: 16px;
+    --text-nav: 14px;
+    --text-body: 16px;
+    --text-hero: clamp(37px, 11vw, 53px);
+    --text-project-title: clamp(30px, 8.5vw, 44px);
+  }
   .site-header { align-items: flex-start; gap: 20px; }
   .identity span { display: none; }
   .identity img { width: 46px; height: 46px; flex-basis: 46px; }
-  .site-nav { gap: 20px; font-size: 14px; }
-  .case-page { --page-pad: 16px; }
-  .case-page .site-header { flex-direction: column; gap: 18px; }
-  .case-page .identity span { display: inline; }
-  .case-page .identity img { width: 46px; }
-  .case-page .site-nav { font-size: 14px; }
+  .site-nav { gap: 20px; }
   .case-page__gallery .case-page__panel--wide { width: 100%; }
   .intro { padding-top: 74px; }
-  .intro h1 { font-size: clamp(37px, 11vw, 53px); }
-  .intro p { font-size: 16px; }
   .project-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .projects { --project-gap: 12px; }
   .contact h2 { font-size: clamp(35px, 10vw, 49px); }
