@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Айдентика парка, в котором привычные растения и насекомые кажутся огромными. Проект объединяет логотип, бейджи, карту и 3D-сцены, показывающие парк с точки зрения маленького посетителя." />
     <meta name="theme-color" content="#ffffff" />
-    <title>Микропарк: айдентика — Виктория Напрюшкина</title>
+    <title>Микропарк: айдентика и 3D-пространство — Виктория Напрюшкина</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
@@ -26,7 +26,7 @@
 
     <main>
       <header class="case-page__intro shell">
-        <h1 id="case-title">Микропарк: айдентика</h1>
+        <h1 id="case-title">Микропарк: айдентика и 3D-пространство</h1>
         <p class="case-page__description">Айдентика парка, в котором привычные растения и насекомые кажутся огромными. Проект объединяет логотип, бейджи, карту и 3D-сцены, показывающие парк с точки зрения маленького посетителя.</p>
         <dl class="case-page__meta">
           <dt>Категория</dt>
@@ -36,12 +36,17 @@
         </dl>
       </header>
 
-      <section class="case-page__gallery shell-wide" aria-label="Материалы проекта">
+      <figure class="product-case__cover shell-wide">
+        <img src="images/12.jpg" width="2636" height="1500" alt="Посетительница у указателя в 3D-пространстве «Микропарк»" fetchpriority="high" />
+      </figure>
+
+      <section class="product-case product-case--story shell-wide" aria-label="Материалы проекта">
+        <section class="product-case__section" id="micropark-3d" aria-labelledby="micropark-space-title">
+          <h2 id="micropark-space-title">3D-пространство</h2>
+          <p>Парк показан с точки зрения посетителя, который будто уменьшился в сто раз. Знакомые растения задают новый масштаб, а тропинки, указатели и домики помогают ориентироваться в пространстве.</p>
+        </section>
         <figure>
-          <img src="images/micropark-identity/flower.png" width="3840" height="2160" alt="Розовый цветок и тропинки Микропарка, вид сверху" fetchpriority="high" />
-        </figure>
-        <figure>
-          <img src="images/micropark-identity/identity.png" width="1781" height="790" alt="Фирменный бейдж и логотип «Микропарка»" loading="lazy" decoding="async" />
+          <img src="images/micropark-identity/flower.png" width="3840" height="2160" alt="Розовый цветок и тропинки Микропарка, вид сверху" loading="lazy" decoding="async" />
         </figure>
         <figure>
           <img src="images/micropark-identity/landscape.jpg" width="1752" height="986" alt="3D-сцена с огромными цветами и домиками" loading="lazy" decoding="async" />
@@ -49,9 +54,19 @@
         <figure>
           <img src="images/micropark-identity/details.png" width="1771" height="582" alt="Зона отдыха и гусеница рядом с домиком" loading="lazy" decoding="async" />
         </figure>
+
+        <section class="product-case__section" aria-labelledby="micropark-brand-title">
+          <h2 id="micropark-brand-title">Айдентика и навигация</h2>
+          <p>Логотип и фирменный зелёный цвет связывают бейджи сотрудников и печатные материалы. Карта продолжает эту систему и показывает, как устроен парк и где искать его основные зоны.</p>
+        </section>
+        <figure>
+          <img src="images/micropark-identity/identity.png" width="1781" height="790" alt="Фирменный бейдж и логотип «Микропарка»" loading="lazy" decoding="async" />
+        </figure>
         <figure>
           <img src="images/micropark-identity/map.jpg" width="1751" height="780" alt="Печатная карта парка и обложка «О Микропарке»" loading="lazy" decoding="async" />
         </figure>
+
+        <p><a class="case__title-link" href="micropark.html">Смотреть веб-сайт «Микропарка»</a></p>
       </section>
     </main>
 

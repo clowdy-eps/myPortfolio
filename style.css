@@ -305,6 +305,10 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
 .product-case__section ul,
 .product-case__section ol { padding-inline-start: 1.3em; }
 .product-case__section li + li { margin-top: 0.6em; }
+.product-case--story figure { margin: 0 0 clamp(20px, 3vw, 48px); }
+.product-case--story figure:last-child { margin-bottom: 0; }
+.product-case--story img { width: 100%; height: auto; }
+.product-case--story p + p { margin-top: 0.8em; }
 .case-assets-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
