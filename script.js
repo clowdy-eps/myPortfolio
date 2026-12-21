@@ -67,3 +67,23 @@ document.querySelectorAll("[data-copy-email]").forEach((button) => {
     }, 2600);
   });
 });
+
+const moscowClock = document.querySelector("[data-moscow-clock]");
+
+if (moscowClock) {
+  const moscowTime = new Intl.DateTimeFormat("ru-RU", {
+    timeZone: "Europe/Moscow",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  });
+
+  function updateMoscowClock() {
+    const now = new Date();
+    moscowClock.textContent = moscowTime.format(now);
+    window.setTimeout(updateMoscowClock, 60_000 - (now.getTime() % 60_000));
+  }
+
+  updateMoscowClock();
+  moscowClock.hidden = false;
+}
