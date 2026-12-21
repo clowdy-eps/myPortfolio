@@ -208,7 +208,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   min-width: 0;
   margin: 0;
 }
-.project img {
+.project img, .case__cover-link > img {
   width: 100%;
   height: auto;
 }
@@ -370,15 +370,6 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   font-size: var(--text-caption);
   list-style: none;
 }
-.heart-cover { position: relative; }
-.heart-cover img:not(:first-child) {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-}
-.heart-cover .heart-cover__mark { top: 16.3%; width: 21.1%; }
-.heart-cover .heart-cover__name { top: 46%; width: 42.8%; }
-.heart-cover .heart-cover__tagline { top: 71%; width: 27.3%; }
 
 .contact {
   display: flex;
