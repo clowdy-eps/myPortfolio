@@ -7,7 +7,7 @@
   --text-nav: clamp(16px, 1.04vw, 20px);
   --text-body: clamp(17px, 1.04vw, 20px);
   --text-caption: clamp(16px, 1.25vw, 24px);
-  --text-hero: clamp(46px, 4.1vw, 78px);
+  --text-hero: clamp(46px, 4.5vw, 86px);
   --text-project-title: clamp(36px, 3.35vw, 64px);
   --text-project-body: clamp(14px, 0.94vw, 18px);
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -47,7 +47,7 @@ img { display: block; max-width: 100%; }
 .identity {
   display: inline-flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   font-size: var(--text-nav);
   font-weight: 500;
   line-height: 1.1;
@@ -145,6 +145,10 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   line-height: 1;
   letter-spacing: -0.045em;
 }
+.intro__heading {
+  display: grid;
+  gap: clamp(14px, 1.6vw, 28px);
+}
 .intro p {
   max-width: 472px;
   margin: 0;
@@ -152,6 +156,11 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: -0.01em;
+}
+.intro .intro__subtitle {
+  max-width: 40ch;
+  font-size: var(--text-caption);
+  line-height: 1.25;
 }
 
 .projects {
@@ -375,41 +384,6 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   list-style: none;
 }
 
-.contact {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(64px, 6vw, 116px);
-  padding-block: clamp(96px, 8.8vw, 168px) clamp(24px, 2.5vw, 48px);
-}
-.contact__center {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: clamp(22px, 2.15vw, 40px);
-  text-align: center;
-}
-.contact h2 {
-  margin: 0;
-  font-size: clamp(45px, 4.1vw, 78px);
-  font-weight: 500;
-  line-height: 1;
-  letter-spacing: -0.04em;
-}
-.contact-button {
-  display: inline-flex;
-  min-width: 276px;
-  min-height: 82px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px;
-  color: #fff;
-  background: var(--orange);
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: -0.04em;
-  transition: background-color 180ms ease;
-}
-.contact-button:hover { background-color: #df5310; }
 .footer {
   display: flex;
   align-items: center;
@@ -421,6 +395,37 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   letter-spacing: -0.01em;
 }
 .footer p { margin: 0; }
+.case-next {
+  display: grid;
+  gap: clamp(16px, 2vw, 32px);
+  margin-block-start: clamp(36px, 5vw, 80px);
+  padding-block-start: clamp(16px, 2vw, 32px);
+  border-top: 1px solid #dedede;
+}
+.case-next__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: var(--text-caption);
+}
+.case-next__header h2 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 500;
+}
+.case-next__card { max-width: 42rem; }
+.case-next__card .case__caption {
+  margin-top: 12px;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.case-next__card:hover .case__title-link::after,
+.case-next__card:focus-visible .case__title-link::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
 .project-footer {
   padding-block: clamp(48px, 6vw, 116px) clamp(24px, 2.5vw, 48px);
 }
@@ -468,7 +473,6 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   .case-page__intro { grid-template-columns: minmax(0, 1fr); }
   :root { --page-pad: 28px; }
   .site-header { padding-top: 18px; }
-  .identity { gap: 14px; }
   .identity img { width: 52px; height: 52px; flex-basis: 52px; }
   .intro {
     grid-template-columns: 1fr;
@@ -500,9 +504,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   .intro { padding-top: 74px; }
   .project-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .projects { --project-gap: 12px; }
-  .contact h2 { font-size: clamp(35px, 10vw, 49px); }
-  .contact-button { min-width: 210px; min-height: 64px; font-size: 17px; }
-  .footer { flex-direction: column-reverse; gap: 20px; font-size: 14px; }
+  .footer { flex-direction: column; gap: 20px; font-size: 14px; }
   .footer__links { gap: 12px; }
 }
 
