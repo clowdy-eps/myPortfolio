@@ -510,6 +510,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   .about-page__intro, .about-page__skills { grid-template-columns: minmax(0, 1fr); }
   .about-page__portrait { width: 104px; }
   .intro { padding-top: 82px; }
+  .intro .intro__description { display: none; }
   .project-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .projects { --project-gap: 12px; }
   .footer { flex-direction: column; gap: 20px; font-size: 14px; }
