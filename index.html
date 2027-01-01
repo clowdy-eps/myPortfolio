@@ -7,9 +7,20 @@
     <meta name="theme-color" content="#ffffff" />
     <title>Напрюшкина Виктория — UX/UI и product-дизайнер</title>
     <link rel="stylesheet" href="style.css" />
+    <style>
+      body.portfolio-index { --page-pad: 10vw; --portfolio-content-max: 1520px; }
+      body.portfolio-index .shell, body.portfolio-index .shell-wide {
+        width: min(calc(100% - var(--page-pad) - var(--page-pad)), var(--portfolio-content-max));
+        max-width: var(--portfolio-content-max);
+        margin-inline: auto;
+      }
+      body.portfolio-index .shell { padding-inline: 0; }
+      @media (min-width: 641px) and (max-width: 960px) { body.portfolio-index { --page-pad: 6vw; } }
+      @media (max-width: 640px) { body.portfolio-index { --page-pad: 20px; } }
+    </style>
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body class="portfolio-index">
     <a class="skip-link" href="#projects">Перейти к проектам</a>
 
     <header class="site-header shell" aria-label="Шапка сайта">
