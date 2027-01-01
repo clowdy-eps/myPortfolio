@@ -255,6 +255,7 @@ body.role-page.role-editorial-case .site-nav { gap:clamp(20px,2.7vw,48px); }
   line-height:1.45;
 }
 .case-back {
+  color:var(--role-muted);
   display:inline-block;
   font-weight:500;
   margin-bottom:28px;
