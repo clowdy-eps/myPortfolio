@@ -87,3 +87,35 @@ if (moscowClock) {
   updateMoscowClock();
   moscowClock.hidden = false;
 }
+
+// Preserve role-specific navigation on the shared project pages.
+(() => {
+  const role = new URLSearchParams(location.search).get("portfolio");
+  const variants = {
+    pm: ["product-manager.html", "1iyvVlPozXvGdg1fE1QMFB0Fxxr6Febkw", ["from-heart.html"]],
+    pd: ["product-design.html", "1Vuz5AizE2mV4F5UbtOLnvQoCdmqNi2Xj", ["alter-band.html","from-heart.html","travelog.html","tolko-etiketka.html"]],
+    web: ["web-design.html", "18ujeqUo4e84SF0ibONxgIOPhsQozOuoa", ["tolko-etiketka.html","micropark.html","alter-band.html","radiohead.html"]],
+    brand: ["communication-design.html", "1qIqzD-qQlO5BRBt1TD0yl87nQsgEUKhC", ["micropark-identity.html","from-heart.html"]]
+  };
+  if (!Object.hasOwn(variants, role)) return;
+  const [home, cvId, cases] = variants[role];
+  const current = location.pathname.split("/").pop();
+  document.querySelectorAll('a[href="index.html"], a[href="index.html#projects"]').forEach(a => {
+    a.setAttribute("href", home);
+  });
+  document.querySelectorAll('a[href^="https://drive.google.com/file/d/"]').forEach(a => {
+    if (a.textContent.trim() === "CV") a.href = "https://drive.google.com/file/d/" + cvId + "/view";
+  });
+  const next = document.querySelector(".case-next__card");
+  if (next) {
+    const nextPage = (next.getAttribute("href") || "").split("?")[0];
+    if (!cases.includes(nextPage) || nextPage === current) {
+      next.hidden = true;
+      next.style.display = "none";
+      const title = document.querySelector(".case-next__header h2");
+      if (title) title.textContent = "Портфолио";
+    } else {
+      next.setAttribute("href", nextPage + "?portfolio=" + role);
+    }
+  }
+})();
