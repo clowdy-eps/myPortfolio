@@ -406,3 +406,6 @@ body.role-page.role-editorial-case .case-article .case-next__card .case__caption
   body.role-page.role-editorial-case .case-meta--shared > div:nth-child(3) { grid-column:1/-1; }
   body.role-page.role-editorial-case .pm-content figure { margin-top:16px; }
 }
+
+/* Hide the development overlay for portfolio review; layout grid remains unchanged. */
+.layout-guide { display: none !important; }
