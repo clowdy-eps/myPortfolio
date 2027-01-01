@@ -612,3 +612,23 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   .about-page__intro > :first-child, .about-page__skills > :first-child { grid-column: 1 / 3; }
   .about-page__intro > :last-child, .about-page__skills > :last-child { grid-column: 3 / -1; }
 }
+
+/* Visible Figma-style layout guide: 4% red, never intercepts input. */
+body::after {
+  content: "";
+  position: fixed;
+  inset-block: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(calc(100% - 2 * var(--page-pad)), 1757px);
+  z-index: 999;
+  pointer-events: none;
+  background-image: linear-gradient(to right,
+    rgba(255, 0, 0, 0.04) 0,
+    rgba(255, 0, 0, 0.04) calc(100% - var(--layout-gutter)),
+    transparent calc(100% - var(--layout-gutter)),
+    transparent 100%);
+  background-size: calc((100% + var(--layout-gutter)) / var(--layout-columns)) 100%;
+  background-repeat: repeat-x;
+}
+@media print { body::after { display: none; } }
