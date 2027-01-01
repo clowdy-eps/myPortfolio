@@ -99,8 +99,12 @@ if (moscowClock) {
   };
   if (!Object.hasOwn(variants, role)) return;
   const [home, cvId, cases] = variants[role];
+  document.body.classList.add("role-context");
+  document.querySelectorAll(".role-versions a").forEach(a => {
+    if (a.getAttribute("href") === home) a.setAttribute("aria-current", "true");
+  });
   const current = location.pathname.split("/").pop();
-  document.querySelectorAll('a[href="index.html"], a[href="index.html#projects"]').forEach(a => {
+  document.querySelectorAll('a[href="index.html"]:not(.role-versions a), a[href="index.html#projects"]').forEach(a => {
     a.setAttribute("href", home);
   });
   document.querySelectorAll('a[href^="https://drive.google.com/file/d/"]').forEach(a => {

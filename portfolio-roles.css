@@ -387,3 +387,21 @@ body.role-page.role-editorial-case .footer { font-size:16px; font-weight:500; }
   body.role-page.role-editorial-case .pm-bars>div { grid-template-columns:minmax(100px,1fr) minmax(40px,1fr) 26px; gap:8px; }
   body.role-page.role-editorial-case .footer { font-size:14px; }
 }
+
+/* Shared editorial project pages: gallery rhythm and legacy-link compatibility. */
+.case-shared:not(.role-context) .layout-guide { display:none; }
+body.role-page.role-editorial-case .case-meta--shared { grid-template-columns:minmax(0,1.3fr) minmax(0,.6fr) minmax(0,1.5fr); }
+body.role-page.role-editorial-case .pm-content figure { margin:24px 0 0; }
+body.role-page.role-editorial-case .pm-content figure:first-child { margin-top:0; }
+body.role-page.role-editorial-case .pm-content figure img { display:block; width:100%; height:auto; max-width:100%; }
+body.role-page.role-editorial-case .case-article .case-next { width:100%; max-width:none; margin:40px 0 0; padding:0; border-top:0; }
+body.role-page.role-editorial-case .case-article .case-next__header { font-size:16px; }
+body.role-page.role-editorial-case .case-article .case-next__header h2 { font-size:20px; font-weight:500; }
+body.role-page.role-editorial-case .case-article .case-next__card { max-width:440px; width:100%; }
+body.role-page.role-editorial-case .case-article .case-next__card img { width:100%; height:auto; }
+body.role-page.role-editorial-case .case-article .case-next__card .case__caption { font-size:16px; }
+@media (max-width:640px) {
+  body.role-page.role-editorial-case .case-meta--shared { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  body.role-page.role-editorial-case .case-meta--shared > div:nth-child(3) { grid-column:1/-1; }
+  body.role-page.role-editorial-case .pm-content figure { margin-top:16px; }
+}

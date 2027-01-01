@@ -6,11 +6,13 @@
     <meta name="description" content="Сервис для артистов и сессионных музыкантов. Лендинг объясняет, как найти замену на концерт, кому подходит сервис и как к нему присоединиться." />
     <meta name="theme-color" content="#ffffff" />
     <title>Alter Band — Виктория Напрюшкина</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=grid-20270102" />
+    <link rel="stylesheet" href="portfolio-roles.css?v=case-unified-20270102" />
+    <script src="script.js?v=case-unified-20270102" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#case-title">Перейти к кейсу</a>
+  <body class="role-page role-editorial-case case-shared">
+    <div class="layout-guide" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <a class="skip-link" href="#main">Перейти к кейсу</a>
 
     <header class="site-header shell" aria-label="Шапка сайта">
       <a class="identity" href="index.html" aria-label="На главную">
@@ -24,53 +26,41 @@
       </nav>
     </header>
 
-    <main>
-      <header class="case-page__intro shell">
-        <h1 id="case-title">Alter Band</h1>
-        <p class="case-page__description">Сервис поиска сессионных рок-музыкантов. Артисты могут искать замену или участника на отдельное выступление, а музыканты — находить проекты по инструменту, городу и дате.</p>
-        <dl class="case-page__meta">
-          <dt>Категория</dt>
-          <dd>Брендинг, продуктовый дизайн, лендинг, веб-разработка</dd>
-          <dt>Год</dt>
-          <dd>2026</dd>
-          <dt>Статус</dt>
-          <dd>MVP в разработке</dd>
-        </dl>
-        <p class="product-case__landing"><a class="case__title-link" href="https://alterband.ru/" target="_blank" rel="noopener noreferrer">Открыть лендинг alterband.ru</a></p>
-      </header>
-
-      <figure class="product-case__cover shell-wide">
+    <main id="main" class="case-layout shell-wide">
+  <aside class="case-sidebar"><a class="case-back" href="index.html#projects">← Все проекты</a>
+    <nav class="case-toc" aria-label="Содержание кейса"><a href="#overview" aria-current="location">Обзор</a>
+<a href="#alter-goal">Цель продукта</a>
+<a href="#alter-tasks">Задачи</a>
+<a href="#alter-promotion">План продвижения</a>
+<a href="#alter-metrics">Как оценивать пилот</a></nav>
+  </aside>
+  <article class="case-article" aria-labelledby="case-title">
+    <header class="case-overview" id="overview">
+      <figure class="case-cover">
         <img src="images/ALTER.png" width="1727" height="946" alt="Alter Band — сервис для поиска сессионных рок-музыкантов" fetchpriority="high" />
       </figure>
-
-      <section class="product-case shell-wide" aria-label="Продуктовый кейс и план продвижения">
-        <section class="product-case__section" aria-labelledby="alter-goal">
-          <h2 id="alter-goal">Цель продукта</h2>
-          <p>Сократить путь от запроса «нужен музыкант на конкретную дату» до подтверждённой договорённости. На этапе запуска задача лендинга — объяснить этот сценарий и собрать заявки от артистов и музыкантов для первого пилота.</p>
-        </section>
-        <section class="product-case__section" aria-labelledby="alter-tasks">
-          <h2 id="alter-tasks">Задачи</h2>
-          <ul>
+      <h1 id="case-title">Alter Band</h1>
+      <p class="case-lead">Сервис поиска сессионных рок-музыкантов. Артисты могут искать замену или участника на отдельное выступление, а музыканты — находить проекты по инструменту, городу и дате.</p>
+      <dl class="case-meta case-meta--shared"><div><dt>Категория</dt><dd>Брендинг, продуктовый дизайн, лендинг, веб-разработка</dd></div>
+<div><dt>Год</dt><dd>2026</dd></div>
+<div><dt>Статус</dt><dd>MVP в разработке</dd></div></dl>
+      <a class="role-link" href="https://alterband.ru/" target="_blank" rel="noopener noreferrer">Открыть лендинг alterband.ru</a>
+    </header>
+    <div class="pm-story">
+      <section class="pm-section" id="alter-goal"><h2>Цель продукта</h2><div class="pm-content"><p>Сократить путь от запроса «нужен музыкант на конкретную дату» до подтверждённой договорённости. На этапе запуска задача лендинга — объяснить этот сценарий и собрать заявки от артистов и музыкантов для первого пилота.</p></div></section>
+<section class="pm-section" id="alter-tasks"><h2>Задачи</h2><div class="pm-content"><ul>
             <li>Описать два сценария: артисту нужно найти музыканта, а музыканту — подходящее выступление.</li>
             <li>Определить данные для подбора: город, дата, инструмент, жанр и формат выступления.</li>
             <li>Подготовить лендинг и форму заявки. Собрать обратную связь, чтобы выбрать функции для первой версии.</li>
-          </ul>
-        </section>
-        <section class="product-case__section" aria-labelledby="alter-promotion">
-          <h2 id="alter-promotion">План продвижения</h2>
-          <ol>
+          </ul></div></section>
+<section class="pm-section" id="alter-promotion"><h2>План продвижения</h2><div class="pm-content"><ol>
             <li><strong>Начать с пилота в одном городе.</strong> Привлекать артистов и музыкантов параллельно, чтобы на первые заявки было кому откликнуться.</li>
             <li><strong>Проверить каналы.</strong> Публикации в музыкальных Telegram- и VK-сообществах, партнёрства с репетиционными базами и студиями, поисковые материалы про замену музыканта на концерт. Для каждого канала — отдельная ссылка с UTM-меткой.</li>
             <li><strong>Проверить подбор вручную.</strong> Провести первые заявки по цепочке «лендинг → заявка → подходящий отклик → договорённость» и выявить, на каком шаге люди останавливаются.</li>
-          </ol>
-        </section>
-        <section class="product-case__section" aria-labelledby="alter-metrics">
-          <h2 id="alter-metrics">Как оценивать пилот</h2>
-          <p>Сравнивать по каналам конверсию из визита в заявку и долю заявок, которые подходят для пилота. Для подбора отслеживать время до первого подходящего отклика и долю запросов, завершившихся подтверждённой договорённостью. Эти показатели запланированы к сбору после запуска пилота.</p>
-        </section>
-      </section>
-
-      <nav class="case-next shell-wide" aria-label="Навигация по проектам">
+          </ol></div></section>
+<section class="pm-section" id="alter-metrics"><h2>Как оценивать пилот</h2><div class="pm-content"><p>Сравнивать по каналам конверсию из визита в заявку и долю заявок, которые подходят для пилота. Для подбора отслеживать время до первого подходящего отклика и долю запросов, завершившихся подтверждённой договорённостью. Эти показатели запланированы к сбору после запуска пилота.</p></div></section>
+    </div>
+    <nav class="case-next" aria-label="Навигация по проектам">
         <div class="case-next__header">
           <h2>Следующий кейс</h2>
           <a class="case__title-link" href="index.html#projects">Все проекты</a>
@@ -83,16 +73,45 @@
           </div>
         </a>
       </nav>
-    </main>
+  </article>
+</main>
 
     <footer class="footer shell project-footer">
-      <p>Москва (GMT+3) <span class="footer__clock" data-moscow-clock hidden></span></p>
+      <p>Виктория Напрюшкина</p>
       <div class="footer__links">
         <a href="https://drive.google.com/file/d/1MLDWBVBqCz2SjESxH9-on2-kVFLBnGsP/view?usp=sharing" target="_blank" rel="noreferrer">CV</a>
         <a href="https://t.me/torinap" target="_blank" rel="noreferrer">@torinap</a>
         <button class="email-copy" type="button" data-copy-email="viknap2006@yandex.ru" aria-label="E-mail — скопировать адрес">viknap2006@yandex.ru</button>
       </div>
     </footer>
+    <nav class="role-versions shell" aria-label="Другие версии портфолио"><a href="product-manager.html">Product Manager</a><a href="product-design.html">Product & UX/UI Designer</a><a href="web-design.html">Веб-дизайнер</a><a href="communication-design.html">Коммуникационный дизайнер</a><a href="index.html">Все работы</a></nav>
     <p class="copy-status" role="status"></p>
+  <script>
+(() => {
+  const links = [...document.querySelectorAll('.case-toc a[href^="#"]')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  let pending = false;
+  function updateCurrent() {
+    pending = false;
+    const threshold = Math.min(160, innerHeight * 0.25);
+    let active = 0;
+    for (let i = 0; i < sections.length; i++) {
+      if (sections[i] && sections[i].getBoundingClientRect().top <= threshold) active = i;
+    }
+    if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3) active = links.length - 1;
+    links.forEach((link, index) => {
+      if (index === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  function schedule() {
+    if (!pending) { pending = true; requestAnimationFrame(updateCurrent); }
+  }
+  window.addEventListener('scroll', schedule, {passive: true});
+  window.addEventListener('resize', schedule);
+  window.addEventListener('hashchange', schedule);
+  schedule();
+})();
+</script>
   </body>
 </html>

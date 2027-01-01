@@ -6,11 +6,13 @@
     <meta name="description" content="Микропарк — дизайн и разработка сайта парка. Кейс Виктории Напрюшкиной." />
     <meta name="theme-color" content="#ffffff" />
     <title>Микропарк: веб-сайт — Виктория Напрюшкина</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=grid-20270102" />
+    <link rel="stylesheet" href="portfolio-roles.css?v=case-unified-20270102" />
+    <script src="script.js?v=case-unified-20270102" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#case-title">Перейти к кейсу</a>
+  <body class="role-page role-editorial-case case-shared">
+    <div class="layout-guide" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <a class="skip-link" href="#main">Перейти к кейсу</a>
 
     <header class="site-header shell" aria-label="Шапка сайта">
       <a class="identity" href="index.html" aria-label="На главную">
@@ -24,52 +26,42 @@
       </nav>
     </header>
 
-    <main>
-      <header class="case-page__intro shell">
-        <h1 id="case-title">Микропарк: веб-сайт</h1>
-        <p class="case-page__description">Разработан адаптивный сайт из пяти страниц.<br /><br /><a class="case__title-link" href="https://clowdy-eps.github.io/microparkWebsite/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 3px;">Перейти на сайт ↗</a></p>
-        <dl class="case-page__meta">
-          <dt>Категория</dt>
-          <dd>Веб-дизайн, веб-разработка</dd>
-          <dt>Год</dt>
-          <dd>2026</dd>
-        </dl>
-      </header>
-
-      <figure class="product-case__cover shell-wide">
+    <main id="main" class="case-layout shell-wide">
+  <aside class="case-sidebar"><a class="case-back" href="index.html#projects">← Все проекты</a>
+    <nav class="case-toc" aria-label="Содержание кейса"><a href="#overview" aria-current="location">Обзор</a>
+<a href="#micropark-goal">Концепция</a>
+<a href="#micropark-store">Магазин</a>
+<a href="#micropark-responsive">Телефон и планшет</a></nav>
+  </aside>
+  <article class="case-article" aria-labelledby="case-title">
+    <header class="case-overview" id="overview">
+      <figure class="case-cover">
         <img src="images/micropark/home.jpg" width="1729" height="973" alt="Главная страница сайта «Микропарк» на ноутбуке среди мха и камней" fetchpriority="high" />
       </figure>
-
-      <section class="product-case product-case--story shell-wide" aria-label="Кейс сайта «Микропарк»">
-        <section class="product-case__section" aria-labelledby="micropark-goal">
-          <h2 id="micropark-goal">Концепция</h2>
-          <p>Крупные планы растений и камней передают ощущение изменённого масштаба.</p>
-        </section>
-        <figure>
+      <h1 id="case-title">Микропарк: веб-сайт</h1>
+      <p class="case-lead">Разработан адаптивный сайт из пяти страниц.</p>
+      <dl class="case-meta case-meta--shared"><div><dt>Категория</dt><dd>Веб-дизайн, веб-разработка</dd></div>
+<div><dt>Год</dt><dd>2026</dd></div></dl>
+      <a class="role-link" href="https://clowdy-eps.github.io/microparkWebsite/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 3px;">Перейти на сайт ↗</a>
+    </header>
+    <div class="pm-story">
+      <section class="pm-section" id="micropark-goal"><h2>Концепция</h2><div class="pm-content"><p>Крупные планы растений и камней передают ощущение изменённого масштаба.</p>
+<figure>
           <img src="images/micropark/tickets.jpg" width="1771" height="996" alt="Страница сайта «Микропарк» на ноутбуке среди камней" loading="lazy" decoding="async" />
-        </figure>
-
-        <section class="product-case__section" aria-labelledby="micropark-store">
-          <h2 id="micropark-store">Магазин</h2>
-          <p>Единая структура карточек упрощает сравнение товаров.</p>
-        </section>
-        <figure>
+        </figure></div></section>
+<section class="pm-section" id="micropark-store"><h2>Магазин</h2><div class="pm-content"><p>Единая структура карточек упрощает сравнение товаров.</p>
+<figure>
           <img src="images/micropark/store.jpg" width="1746" height="982" alt="Экран магазина «Микропарка» с каталогом товаров" loading="lazy" decoding="async" />
-        </figure>
-
-        <section class="product-case__section" aria-labelledby="micropark-responsive">
-          <h2 id="micropark-responsive">Телефон и планшет</h2>
-          <p>Композиция и навигация адаптированы под разные размеры экрана.</p>
-        </section>
-        <figure>
+        </figure></div></section>
+<section class="pm-section" id="micropark-responsive"><h2>Телефон и планшет</h2><div class="pm-content"><p>Композиция и навигация адаптированы под разные размеры экрана.</p>
+<figure>
           <img src="images/micropark/tablet.jpg" width="1724" height="970" alt="Страница сайта «Микропарк» на планшете между камнями" loading="lazy" decoding="async" />
         </figure>
         <figure>
           <img src="images/micropark/mobile.jpg" width="1727" height="972" alt="Мобильные экраны сайта «Микропарк»" loading="lazy" decoding="async" />
-        </figure>
-      </section>
-
-      <nav class="case-next shell-wide" aria-label="Навигация по проектам">
+        </figure></div></section>
+    </div>
+    <nav class="case-next" aria-label="Навигация по проектам">
         <div class="case-next__header">
           <h2>Следующий кейс</h2>
           <a class="case__title-link" href="index.html#projects">Все проекты</a>
@@ -82,16 +74,45 @@
           </div>
         </a>
       </nav>
-    </main>
+  </article>
+</main>
 
     <footer class="footer shell project-footer">
-      <p>Москва (GMT+3) <span class="footer__clock" data-moscow-clock hidden></span></p>
+      <p>Виктория Напрюшкина</p>
       <div class="footer__links">
         <a href="https://drive.google.com/file/d/1MLDWBVBqCz2SjESxH9-on2-kVFLBnGsP/view?usp=sharing" target="_blank" rel="noreferrer">CV</a>
         <a href="https://t.me/torinap" target="_blank" rel="noreferrer">@torinap</a>
         <button class="email-copy" type="button" data-copy-email="viknap2006@yandex.ru" aria-label="E-mail — скопировать адрес">viknap2006@yandex.ru</button>
       </div>
     </footer>
+    <nav class="role-versions shell" aria-label="Другие версии портфолио"><a href="product-manager.html">Product Manager</a><a href="product-design.html">Product & UX/UI Designer</a><a href="web-design.html">Веб-дизайнер</a><a href="communication-design.html">Коммуникационный дизайнер</a><a href="index.html">Все работы</a></nav>
     <p class="copy-status" role="status"></p>
+  <script>
+(() => {
+  const links = [...document.querySelectorAll('.case-toc a[href^="#"]')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  let pending = false;
+  function updateCurrent() {
+    pending = false;
+    const threshold = Math.min(160, innerHeight * 0.25);
+    let active = 0;
+    for (let i = 0; i < sections.length; i++) {
+      if (sections[i] && sections[i].getBoundingClientRect().top <= threshold) active = i;
+    }
+    if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3) active = links.length - 1;
+    links.forEach((link, index) => {
+      if (index === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  function schedule() {
+    if (!pending) { pending = true; requestAnimationFrame(updateCurrent); }
+  }
+  window.addEventListener('scroll', schedule, {passive: true});
+  window.addEventListener('resize', schedule);
+  window.addEventListener('hashchange', schedule);
+  schedule();
+})();
+</script>
   </body>
 </html>

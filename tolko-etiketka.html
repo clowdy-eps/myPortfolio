@@ -6,11 +6,13 @@
     <meta name="description" content="Многостраничный сайт типографии. Страница о производстве объясняет, как напечатать этикетки с маркировкой «Честный знак», от подготовки макета до печати тиража." />
     <meta name="theme-color" content="#ffffff" />
     <title>Только этикетка — Виктория Напрюшкина</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=grid-20270102" />
+    <link rel="stylesheet" href="portfolio-roles.css?v=case-unified-20270102" />
+    <script src="script.js?v=case-unified-20270102" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#case-title">Перейти к кейсу</a>
+  <body class="role-page role-editorial-case case-shared">
+    <div class="layout-guide" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <a class="skip-link" href="#main">Перейти к кейсу</a>
 
     <header class="site-header shell" aria-label="Шапка сайта">
       <a class="identity" href="index.html" aria-label="На главную">
@@ -24,39 +26,69 @@
       </nav>
     </header>
 
-    <main>
-      <header class="case-page__intro shell">
-        <h1 id="case-title">Только этикетка</h1>
-        <p class="case-page__description">Многостраничный сайт типографии. Страница о производстве объясняет, как напечатать этикетки с маркировкой «Честный знак», от подготовки макета до печати тиража.</p>
-        <dl class="case-page__meta">
-          <dt>Категория</dt>
-          <dd>Веб-дизайн, брендинг</dd>
-          <dt>Год</dt>
-          <dd>2026</dd>
-        </dl>
-      </header>
-
-      <section class="case-page__gallery shell-wide" aria-label="Материалы проекта">
-        <figure>
+    <main id="main" class="case-layout shell-wide">
+  <aside class="case-sidebar"><a class="case-back" href="index.html#projects">← Все проекты</a>
+    <nav class="case-toc" aria-label="Содержание кейса"><a href="#overview" aria-current="location">Обзор</a>
+<a href="#materials">Макет страницы</a></nav>
+  </aside>
+  <article class="case-article" aria-labelledby="case-title">
+    <header class="case-overview" id="overview">
+      
+      <h1 id="case-title">Только этикетка</h1>
+      <p class="case-lead">Многостраничный сайт типографии. Страница о производстве объясняет, как напечатать этикетки с маркировкой «Честный знак», от подготовки макета до печати тиража.</p>
+      <dl class="case-meta case-meta--shared"><div><dt>Категория</dt><dd>Веб-дизайн, брендинг</dd></div>
+<div><dt>Год</dt><dd>2026</dd></div></dl>
+      
+    </header>
+    <div class="pm-story">
+      <section class="pm-section" id="materials"><h2>Макет страницы</h2><div class="pm-content"><figure>
           <img src="images/tolko-etiketka/site.png" width="765" height="4096" alt="Макет страницы о производстве этикеток с маркировкой" fetchpriority="high" />
-        </figure>
-      </section>
-
-      <nav class="case-next shell-wide" aria-label="Навигация по проектам">
+        </figure></div></section>
+    </div>
+    <nav class="case-next" aria-label="Навигация по проектам">
         <div class="case-next__header">
           <a class="case__title-link" href="index.html#projects">Все проекты</a>
         </div>
       </nav>
-    </main>
+  </article>
+</main>
 
     <footer class="footer shell project-footer">
-      <p>Москва (GMT+3) <span class="footer__clock" data-moscow-clock hidden></span></p>
+      <p>Виктория Напрюшкина</p>
       <div class="footer__links">
         <a href="https://drive.google.com/file/d/1MLDWBVBqCz2SjESxH9-on2-kVFLBnGsP/view?usp=sharing" target="_blank" rel="noreferrer">CV</a>
         <a href="https://t.me/torinap" target="_blank" rel="noreferrer">@torinap</a>
         <button class="email-copy" type="button" data-copy-email="viknap2006@yandex.ru" aria-label="E-mail — скопировать адрес">viknap2006@yandex.ru</button>
       </div>
     </footer>
+    <nav class="role-versions shell" aria-label="Другие версии портфолио"><a href="product-manager.html">Product Manager</a><a href="product-design.html">Product & UX/UI Designer</a><a href="web-design.html">Веб-дизайнер</a><a href="communication-design.html">Коммуникационный дизайнер</a><a href="index.html">Все работы</a></nav>
     <p class="copy-status" role="status"></p>
+  <script>
+(() => {
+  const links = [...document.querySelectorAll('.case-toc a[href^="#"]')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  let pending = false;
+  function updateCurrent() {
+    pending = false;
+    const threshold = Math.min(160, innerHeight * 0.25);
+    let active = 0;
+    for (let i = 0; i < sections.length; i++) {
+      if (sections[i] && sections[i].getBoundingClientRect().top <= threshold) active = i;
+    }
+    if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3) active = links.length - 1;
+    links.forEach((link, index) => {
+      if (index === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  function schedule() {
+    if (!pending) { pending = true; requestAnimationFrame(updateCurrent); }
+  }
+  window.addEventListener('scroll', schedule, {passive: true});
+  window.addEventListener('resize', schedule);
+  window.addEventListener('hashchange', schedule);
+  schedule();
+})();
+</script>
   </body>
 </html>
