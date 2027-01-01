@@ -79,3 +79,27 @@
 @media(max-width:520px){.role-page .identity{gap:8px;}.role-page .role-intro{padding-top:52px;}.role-page h1{font-size:clamp(37px,10vw,50px);}.role-card-grid,.role-skill-grid,.pm-pair,.pm-channel-grid{grid-template-columns:1fr;}.pm-stats--summary{grid-template-columns:repeat(2,minmax(0,1fr));}.pm-process{grid-template-columns:1fr 1fr;}.pm-stack .pm-cell{grid-template-columns:1fr;gap:6px;}.pm-hero h1{font-size:clamp(37px,10vw,50px);}.pm-hero-meta dl{grid-template-columns:64px minmax(0,1fr);}.pm-bars>div{grid-template-columns:minmax(112px,1.2fr) minmax(50px,1fr) 26px;gap:8px;}.role-page .footer__links{flex-direction:row;flex-wrap:wrap;}}
 @media(prefers-reduced-motion:reduce){.role-card-image img{transition:none;}}
 
+
+/* Development-only visible grid, on new role pages with explicit guide markup. */
+.layout-guide {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  width: min(calc(100% - var(--page-pad) - var(--page-pad)), 1757px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+  pointer-events: none;
+  user-select: none;
+}
+.layout-guide > span { background: rgba(255, 0, 0, 0.05); }
+@media (max-width: 960px) {
+  .layout-guide { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; }
+  .layout-guide > span:nth-child(n+9) { display: none; }
+}
+@media (max-width: 640px) {
+  .layout-guide { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .layout-guide > span:nth-child(n+5) { display: none; }
+}
+@media print { .layout-guide { display: none; } }
