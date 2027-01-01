@@ -19,7 +19,7 @@
 .role-card-copy{max-width:48ch;}
 .role-kicker{font-size:clamp(13px,1vw,17px);color:var(--role-muted);line-height:1.4;margin:0 0 8px;}
 .role-card h2{font-weight:500;font-size:clamp(24px,2.6vw,46px);letter-spacing:-.04em;margin:0 0 10px;line-height:1.08;}
-.role-card h2 a:hover{text-decoration:underline;text-underline-offset:5px;}
+.role-card h2 a:hover{color:var(--role-muted);text-decoration:none;}
 .role-card h2 span{font-size:.65em;font-weight:400;}
 .role-card-copy>p:not(.role-kicker){font-size:clamp(17px,1.28vw,22px);line-height:1.45;margin:8px 0 0;}
 .role-card-copy>p.role-card-metric{font-weight:500;margin-top:clamp(24px,1.7vw,32px);}
@@ -409,3 +409,8 @@ body.role-page.role-editorial-case .case-article .case-next__card .case__caption
 
 /* Hide the development overlay for portfolio review; layout grid remains unchanged. */
 .layout-guide { display: none !important; }
+
+/* Project titles stay clean on hover; retain a visible keyboard focus indicator. */
+.role-card h2 a:focus-visible { text-decoration:none; outline:2px solid currentColor; outline-offset:4px; }
+.role-editorial-case .case-next__card .case__title-link::after { display:none; }
+.role-editorial-case .case-next__card:hover .case__title-link { color:var(--role-muted); }
