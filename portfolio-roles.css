@@ -126,3 +126,20 @@ body.role-page .role-card-grid > .role-card > .role-card-copy { align-self: star
   body.role-page .role-card-grid > .role-card > .role-card-image,
   body.role-page .role-card-grid > .role-card > .role-card-copy { grid-column: 1 / -1; }
 }
+
+/* Visual-design portfolios use the same editorial grid, paired case covers. */
+body.role-page.role-gallery .role-card-grid > .role-card {
+  grid-column: span 6;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: clamp(16px, 1.3vw, 24px);
+}
+body.role-page.role-gallery .role-card-grid > .role-card > .role-card-image,
+body.role-page.role-gallery .role-card-grid > .role-card > .role-card-copy {
+  grid-column: 1 / -1;
+}
+@media (min-width: 641px) and (max-width: 960px) {
+  body.role-page.role-gallery .role-card-grid > .role-card { grid-column: span 4; }
+}
+@media (max-width: 640px) {
+  body.role-page.role-gallery .role-card-grid > .role-card { grid-column: 1 / -1; }
+}
