@@ -143,3 +143,75 @@ body.role-page.role-gallery .role-card-grid > .role-card > .role-card-copy {
 @media (max-width: 640px) {
   body.role-page.role-gallery .role-card-grid > .role-card { grid-column: 1 / -1; }
 }
+
+/* Home pages: generous editorial margins and restrained typographic scale.
+   The original portfolio and existing case pages are not affected. */
+body.role-page.role-home {
+  --page-pad: 10vw;
+  --role-content-max: 1520px;
+  --text-nav: 16px;
+  --text-body: 18px;
+}
+body.role-page.role-home .shell,
+body.role-page.role-home .shell-wide,
+body.role-page.role-home .layout-guide {
+  width: min(calc(100% - var(--page-pad) - var(--page-pad)), var(--role-content-max));
+  max-width: var(--role-content-max);
+  margin-inline: auto;
+}
+body.role-page.role-home .shell { padding-inline: 0; }
+body.role-page.role-home .site-header { padding-top: 24px; }
+body.role-page.role-home .identity { gap: 14px; }
+body.role-page.role-home .identity img { width: 48px; height: 48px; flex-basis: 48px; }
+body.role-page.role-home .site-nav { gap: clamp(20px, 2.7vw, 48px); }
+body.role-page.role-home .role-intro {
+  align-items: end;
+  padding-block: clamp(48px, 4vw, 76px) clamp(48px, 4.6vw, 80px);
+}
+body.role-page.role-home h1 {
+  font-size: clamp(40px, 3.15vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -.042em;
+}
+body.role-page.role-home .role-subtitle {
+  font-size: clamp(18px, 1.25vw, 21px);
+  line-height: 1.38;
+  margin-top: 16px;
+  max-width: 42ch;
+}
+body.role-page.role-home .role-about {
+  font-size: clamp(16px, 1.05vw, 18px);
+  line-height: 1.6;
+  max-width: 48ch;
+}
+body.role-page.role-home .role-card-grid { row-gap: clamp(40px, 4vw, 64px); }
+body.role-page.role-home .role-card h2 {
+  font-size: clamp(23px, 1.65vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -.028em;
+  margin-bottom: 8px;
+}
+body.role-page.role-home .role-kicker { font-size: 14px; margin-bottom: 7px; }
+body.role-page.role-home .role-card-copy > p:not(.role-kicker) {
+  font-size: clamp(16px, 1.05vw, 18px);
+  line-height: 1.55;
+}
+body.role-page.role-home .role-card-copy > p.role-card-metric {
+  margin-top: 24px;
+}
+body.role-page.role-home.role-gallery .role-card-grid > .role-card { row-gap: 16px; }
+body.role-page.role-home .footer { font-size: 16px; font-weight: 500; }
+@media (min-width: 641px) and (max-width: 960px) {
+  body.role-page.role-home { --page-pad: 6vw; }
+  body.role-page.role-home .role-intro { padding-block: 56px; gap: 20px; }
+}
+@media (max-width: 640px) {
+  body.role-page.role-home { --page-pad: 20px; --text-nav: 14px; }
+  body.role-page.role-home .site-header { padding-top: 18px; }
+  body.role-page.role-home .site-nav { gap: 8px 16px; }
+  body.role-page.role-home .identity img { width: 42px; height: 42px; flex-basis: 42px; }
+  body.role-page.role-home .role-intro { padding-block: 44px 40px; gap: 20px; }
+  body.role-page.role-home h1 { font-size: clamp(32px, 8.5vw, 44px); }
+  body.role-page.role-home .role-card-grid { row-gap: 36px; }
+  body.role-page.role-home .footer { font-size: 14px; }
+}
