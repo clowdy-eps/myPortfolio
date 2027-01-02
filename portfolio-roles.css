@@ -426,3 +426,9 @@ body.role-page.role-editorial-case .case-article .case-next__card .case__caption
 }
 .case-cover img[src="images/from-heart/6.png"],
 .case-next__card img[src="images/from-heart/6.png"] { aspect-ratio:16/9; }
+
+/* On phones, let the case cover follow the site header directly. */
+@media (max-width:640px) {
+  body.role-editorial-case .case-sidebar { display:none; }
+  body.role-editorial-case .case-layout { gap:0; }
+}
