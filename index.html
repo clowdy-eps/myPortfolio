@@ -59,6 +59,10 @@
         .portfolio-index .case__caption--editorial h2 {font-size:26px;}
         .portfolio-index .case-summary__meta {margin-top:8px;}
       }
+      /* Consistent landscape covers, without stretching source images. */
+      .portfolio-index .case__cover-link {display:block; aspect-ratio:16 / 9; overflow:hidden;}
+      .portfolio-index .case__cover-link > .project {height:100%;margin:0;}
+      .portfolio-index .case__cover-link img {display:block;width:100%;height:100%;object-fit:cover;object-position:center;}
     </style>
     <script src="script.js" defer></script>
   </head>
