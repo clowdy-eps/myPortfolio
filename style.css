@@ -612,3 +612,21 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
   .about-page__intro > :first-child, .about-page__skills > :first-child { grid-column: 1 / 3; }
   .about-page__intro > :last-child, .about-page__skills > :last-child { grid-column: 3 / -1; }
 }
+
+/* Shared site header: match the general portfolio on every page. */
+body header.site-header.shell[aria-label] {
+  width:min(80%,1520px); max-width:1520px; margin-inline:auto; padding-inline:0; padding-top:28px;
+  --text-nav:clamp(16px,1.04vw,20px);
+}
+body header.site-header.shell[aria-label] .identity { gap:20px; font-size:var(--text-nav); }
+body header.site-header.shell[aria-label] .identity img { width:64px; height:64px; flex-basis:64px; }
+body header.site-header.shell[aria-label] .site-nav { gap:clamp(28px,3.65vw,70px); font-size:var(--text-nav); }
+@media (min-width:641px) and (max-width:960px) {
+  body header.site-header.shell[aria-label] { width:88%; padding-top:18px; }
+  body header.site-header.shell[aria-label] .identity img { width:52px; height:52px; flex-basis:52px; }
+}
+@media (max-width:640px) {
+  body header.site-header.shell[aria-label] { width:calc(100% - 40px); padding-top:18px; --text-nav:14px; }
+  body header.site-header.shell[aria-label] .identity img { width:46px; height:46px; flex-basis:46px; }
+  body header.site-header.shell[aria-label] .site-nav { gap:8px 16px; }
+}
