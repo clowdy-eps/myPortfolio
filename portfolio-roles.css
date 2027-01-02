@@ -422,7 +422,7 @@ body.role-page.role-editorial-case .case-article .case-next__card .case__caption
 .role-card-image img[src="images/from-heart/6.png"],
 .case-cover img[src="images/from-heart/6.png"],
 .case-next__card img[src="images/from-heart/6.png"] {
-  box-sizing:border-box; padding:5%; object-fit:contain; background:#ffe5de;
+  box-sizing:border-box; padding:3.8%; object-fit:contain; background:#ffe5de;
 }
 .case-cover img[src="images/from-heart/6.png"],
 .case-next__card img[src="images/from-heart/6.png"] { aspect-ratio:16/9; }
