@@ -414,3 +414,6 @@ body.role-page.role-editorial-case .case-article .case-next__card .case__caption
 .role-card h2 a:focus-visible { text-decoration:none; outline:2px solid currentColor; outline-offset:4px; }
 .role-editorial-case .case-next__card .case__title-link::after { display:none; }
 .role-editorial-case .case-next__card:hover .case__title-link { color:inherit; }
+
+/* Role versions are accessible by direct URL, not public footer navigation. */
+.role-versions { display:none !important; }
