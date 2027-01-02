@@ -417,3 +417,12 @@ body.role-page.role-editorial-case .case-article .case-next__card .case__caption
 
 /* Role versions are accessible by direct URL, not public footer navigation. */
 .role-versions { display:none !important; }
+
+/* More breathing room around the donor app's screens, matching the original image background. */
+.role-card-image img[src="images/from-heart/6.png"],
+.case-cover img[src="images/from-heart/6.png"],
+.case-next__card img[src="images/from-heart/6.png"] {
+  box-sizing:border-box; padding:5%; object-fit:contain; background:#ffe5de;
+}
+.case-cover img[src="images/from-heart/6.png"],
+.case-next__card img[src="images/from-heart/6.png"] { aspect-ratio:16/9; }
