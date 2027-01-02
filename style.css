@@ -79,15 +79,18 @@ img { display: block; max-width: 100%; }
   background: currentColor;
   content: "";
   transform: scaleX(0);
-  transform-origin: right;
-  transition: transform 220ms ease;
+  transform-origin: left;
+}
+@keyframes underline-sweep {
+  0% { transform: scaleX(0); transform-origin: left; }
+  50% { transform: scaleX(1); transform-origin: left; }
+  100% { transform: scaleX(0); transform-origin: right; }
 }
 .site-nav a:hover::after, .site-nav a:focus-visible::after,
 .footer a:hover::after, .footer a:focus-visible::after,
 .email-copy:hover::after, .email-copy:focus-visible::after,
 .case__title-link:hover::after, .case__title-link:focus-visible::after {
-  transform: scaleX(1);
-  transform-origin: left;
+  animation: underline-sweep 440ms ease-in-out both;
 }
 a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); outline-offset: 6px; }
 .email-copy {
@@ -430,8 +433,7 @@ a:focus-visible, .email-copy:focus-visible { outline: 2px solid var(--orange); o
 }
 .case-next__card:hover .case__title-link::after,
 .case-next__card:focus-visible .case__title-link::after {
-  transform: scaleX(1);
-  transform-origin: left;
+  animation: underline-sweep 440ms ease-in-out both;
 }
 .project-footer {
   padding-block: clamp(48px, 6vw, 116px) clamp(24px, 2.5vw, 48px);
